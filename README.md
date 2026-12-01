@@ -1,76 +1,47 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Abhirup Sahoo</h1>
+<h3 align="center">Creative Web Developer building interactive experiences and useful Android apps</h3>
 
-# Hey, I'm Abhirup 👋
+<img align="right" alt="Coding" width="360" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-**Creative Web Developer · Interactive Experiences & Modern UI**
+- 🔭 I’m currently building **[dB Meter — Sound Level](https://github.com/abhirupsahoo06-web/db-meter-sound-level)**
 
-Building expressive web experiences, browser-based creative tools, and polished product interfaces—with a focus on thoughtful motion, immersive interaction, and useful functionality.
+- 🌱 I’m exploring **creative coding, browser-based computer vision, and modern Android development**
 
-[![GitHub](https://img.shields.io/badge/GitHub-abhirupsahoo06--web-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhirupsahoo06-web)
-[![Explore Projects](https://img.shields.io/badge/Explore_Projects-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/abhirupsahoo06-web?tab=repositories)
+- 👨‍💻 My projects are available at **[github.com/abhirupsahoo06-web](https://github.com/abhirupsahoo06-web?tab=repositories)**
 
-</div>
+- 💬 Ask me about **JavaScript, TypeScript, Kotlin, Jetpack Compose, MediaPipe, and Canvas**
 
----
+- 📫 Reach me at **abhirupsahoo06@gmail.com**
 
-### About Me
+- ⚡ Fun fact: **I turn experimental ideas into working products.**
 
-- 🎨 I build web experiences where visual design, interaction, and useful functionality come together.
-- 🛠️ Interested in **creative coding**, **browser-based computer vision**, **interactive UI**, and modern front-end development.
-- ✨ My approach: build a working version, test it, refine the details, and share what I learn.
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/abhirupsahoo06-web" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="abhirupsahoo06-web" height="30" width="40" /></a>
+</p>
 
----
+<h3 align="left">Languages and tools:</h3>
+<p align="left">
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
+  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a>
+  <a href="https://developer.android.com/jetpack/compose" target="_blank" rel="noreferrer"> <img src="https://developer.android.com/static/images/jetpack/compose/touchlab-logo.svg" alt="jetpack compose" width="40" height="40"/> </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
+</p>
 
-### Featured Projects
+<h3 align="left">Featured projects:</h3>
 
-| Project | What It Does | Stack / Focus |
-| :--- | :--- | :--- |
-| **[Neon Aura AR](https://github.com/abhirupsahoo06-web/Neon-Aura-AR)** | A browser-based neon playground controlled by hand gestures, featuring glowing trails, particles, shockwaves, and reactive sound. | `HTML` · `JavaScript` · `MediaPipe` · `Canvas` · `Web Audio` |
-| **[Parvathinath](https://github.com/abhirupsahoo06-web/Parvathinath)** | A luxury bus-booking platform concept with responsive screens, sleeper-bus layouts, real-time seat selection, and a clear booking flow. | `TypeScript` · `Responsive UI` · `Product Design` |
-| **[ClearCall](https://github.com/abhirupsahoo06-web/ClearCall)** | An in-progress project exploring clear, approachable digital communication. | `Web Development` · `UI/UX` |
-| **[9Moons Music](https://github.com/abhirupsahoo06-web/9Moons-Music)** | A music-focused project created to explore interactive digital experiences. | `Creative Web` · `Music` |
+- 📱 **[dB Meter — Sound Level](https://github.com/abhirupsahoo06-web/db-meter-sound-level)** — real-time sound measurements, live graphs, history, saved sessions, and microphone calibration. [Download →](https://db-meter-sound-level.en.uptodown.com/android)
+- 🖐️ **[Neon Aura AR](https://github.com/abhirupsahoo06-web/Neon-Aura-AR)** — hand-controlled neon trails, particles, shockwaves, and reactive sound.
+- 🎬 **[YouTube Free Tools](https://github.com/abhirupsahoo06-web/youtube-free-tools)** — browser-native creator utilities with no server uploads.
 
----
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abhirupsahoo06-web&show_icons=true&locale=en&layout=compact" alt="Most used languages" /></p>
 
-### Tech Stack
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abhirupsahoo06-web&show_icons=true&locale=en" alt="GitHub stats" /></p>
 
-**Languages**
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abhirupsahoo06-web" alt="GitHub streak" /></p>
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Tools & Creative Web**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=abhirupsahoo06-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Abhirup's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhirupsahoo06-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
-
----
-
-### What Comes Next
-
-More experiments in interactive interfaces, creative web technology, and turning rough concepts into useful products.
-
-<div align="center">
-  <sub>Designed with curiosity. Built one iteration at a time.</sub>
-</div>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=abhirupsahoo06-web&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
