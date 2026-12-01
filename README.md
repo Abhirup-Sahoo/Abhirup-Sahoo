@@ -13,6 +13,8 @@
 
 I’m a creative web developer who turns ideas into expressive, interactive digital experiences. I care about visual rhythm, thoughtful motion, and making technology feel approachable.
 
+> ✦ **<!-- AGE:START -->14<!-- AGE:END -->-year-old developer** building playful, useful products with code and curiosity.
+
 ```text
 currently exploring  →  creative coding · browser computer vision · Android apps
 always building      →  interfaces with personality and purpose
