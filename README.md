@@ -1,6 +1,8 @@
 <div align="center">
 
-# ✦ Abhirup Sahoo
+<img src="https://raw.githubusercontent.com/abhirupsahoo06-web/abhirupsahoo06-web/main/assets/neon-profile-banner.png" alt="Abstract cyan, violet, and magenta neon energy waves" width="100%" />
+
+# ✦ Abhirup Sahoo ✦
 
 ### Creative Web Developer · Interactive Experiences · Modern UI
 
@@ -8,6 +10,8 @@ I build expressive web experiences, browser-based creative tools, and polished p
 
 [![Explore my work](https://img.shields.io/badge/Explore_my_work-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhirupsahoo06-web?tab=repositories)
 [![dB Meter on Uptodown](https://img.shields.io/badge/dB_Meter-00E5FF?style=for-the-badge&logo=android&logoColor=black)](https://db-meter-sound-level.en.uptodown.com/android)
+
+![Profile views](https://komarev.com/ghpvc/?username=abhirupsahoo06-web&color=00E5FF&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
@@ -32,6 +36,11 @@ I combine visual design, thoughtful interaction, and useful functionality to mak
 ## 🧩 Toolkit
 
 `HTML` `CSS` `JavaScript` `TypeScript` `Kotlin` `Jetpack Compose` `Canvas` `MediaPipe` `Web Audio` `UI/UX`
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abhirupsahoo06-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Abhirup's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhirupsahoo06-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020" alt="Most used languages" />
+</div>
 
 ## 🚀 Current direction
 
