@@ -1,65 +1,76 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Hey%2C+I%27m+Abhirup+Sahoo+%F0%9F%91%8B;Creative+Web+%26+Android+Developer;Building+apps+people+actually+use;Turning+ideas+into+polished+products" alt="Animated developer introduction" />
-</a>
+# Hey, I'm Abhirup 👋
 
-<br />
+**Creative Web Developer · Interactive Experiences & Modern UI**
 
-[![GitHub followers](https://img.shields.io/github/followers/abhirupsahoo06-web?label=Followers&style=flat-square&color=58A6FF&logo=github)](https://github.com/abhirupsahoo06-web)
-[![Profile views](https://komarev.com/ghpvc/?username=abhirupsahoo06-web&label=Profile%20views&color=58A6FF&style=flat-square)](https://github.com/abhirupsahoo06-web)
-[![dB Meter](https://img.shields.io/badge/Featured_app-dB%20Meter-58A6FF?style=flat-square&logo=android&logoColor=white)](https://db-meter-sound-level.en.uptodown.com/android)
+Building expressive web experiences, browser-based creative tools, and polished product interfaces—with a focus on thoughtful motion, immersive interaction, and useful functionality.
 
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-abhirupsahoo06--web-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhirupsahoo06-web)
+[![Explore Projects](https://img.shields.io/badge/Explore_Projects-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/abhirupsahoo06-web?tab=repositories)
 
-```ts
-const abhirup = {
-  role: "Creative Web & Android Developer",
-  building: ["useful Android apps", "interactive web experiences"],
-  exploring: ["computer vision", "creative coding", "product design"],
-  approach: "Build → test → refine → ship"
-};
-```
-
-## 🚀 Featured work
-
-### 01 — [dB Meter — Sound Level](https://github.com/abhirupsahoo06-web/db-meter-sound-level)
-
-Modern Android sound-level meter with real-time estimated dB readings, live graphs, sound history, saved sessions, and microphone calibration.
-
-`Kotlin` · `Jetpack Compose` · [Download the app →](https://db-meter-sound-level.en.uptodown.com/android)
-
-### 02 — [Neon Aura AR](https://github.com/abhirupsahoo06-web/Neon-Aura-AR)
-
-An in-browser AR playground where hand gestures control neon trails, particles, shockwaves, and reactive sound.
-
-`JavaScript` · `MediaPipe` · `Canvas` · `Web Audio`
-
-### 03 — [YouTube Free Tools](https://github.com/abhirupsahoo06-web/youtube-free-tools)
-
-Browser-native creator utilities for video crops, thumbnail resizing, and audio export—with no server uploads.
-
-`TypeScript` · `Web APIs`
-
-## 🛠️ Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,kotlin,python,git,github,vercel&theme=dark" alt="Technology stack" />
-</p>
-
-## 📊 Live developer dashboard
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhirupsahoo06-web&show_icons=true&theme=github_dark_dimmed&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhirupsahoo06-web&layout=compact&theme=github_dark_dimmed&hide_border=true" alt="Top languages" />
-  <br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhirupsahoo06-web&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc&area=true&hide_border=true" alt="Live GitHub contribution graph" />
 </div>
 
 ---
 
+### About Me
+
+- 🎨 I build web experiences where visual design, interaction, and useful functionality come together.
+- 🛠️ Interested in **creative coding**, **browser-based computer vision**, **interactive UI**, and modern front-end development.
+- ✨ My approach: build a working version, test it, refine the details, and share what I learn.
+
+---
+
+### Featured Projects
+
+| Project | What It Does | Stack / Focus |
+| :--- | :--- | :--- |
+| **[Neon Aura AR](https://github.com/abhirupsahoo06-web/Neon-Aura-AR)** | A browser-based neon playground controlled by hand gestures, featuring glowing trails, particles, shockwaves, and reactive sound. | `HTML` · `JavaScript` · `MediaPipe` · `Canvas` · `Web Audio` |
+| **[Parvathinath](https://github.com/abhirupsahoo06-web/Parvathinath)** | A luxury bus-booking platform concept with responsive screens, sleeper-bus layouts, real-time seat selection, and a clear booking flow. | `TypeScript` · `Responsive UI` · `Product Design` |
+| **[ClearCall](https://github.com/abhirupsahoo06-web/ClearCall)** | An in-progress project exploring clear, approachable digital communication. | `Web Development` · `UI/UX` |
+| **[9Moons Music](https://github.com/abhirupsahoo06-web/9Moons-Music)** | A music-focused project created to explore interactive digital experiences. | `Creative Web` · `Music` |
+
+---
+
+### Tech Stack
+
+**Languages**
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Tools & Creative Web**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+
+---
+
+### GitHub Activity
+
 <div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=abhirupsahoo06-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Abhirup's GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhirupsahoo06-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
 
-<i>Currently focused on useful apps, interactive interfaces, and shipping better ideas.</i>
+---
 
+### What Comes Next
+
+More experiments in interactive interfaces, creative web technology, and turning rough concepts into useful products.
+
+<div align="center">
+  <sub>Designed with curiosity. Built one iteration at a time.</sub>
 </div>
