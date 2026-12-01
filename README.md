@@ -18,6 +18,34 @@ currently exploring  →  creative coding · browser computer vision · Android 
 always building      →  interfaces with personality and purpose
 ```
 
+## ✺ Featured launch — [YouTube Free Tools](https://youtube-free-tools-liart.vercel.app/)
+
+**A privacy-first creator studio for everyday YouTube workflows.** A focused suite of free tools for enhancing media up to 4K, framing video for every platform, preparing thumbnails, analysing links, extracting audio, and converting video locally.
+
+<div align="center">
+
+[![Open Creator Studio](https://img.shields.io/badge/Open_Creator_Studio-6A5AE0?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube-free-tools-liart.vercel.app/)
+[![GitHub Repository](https://img.shields.io/badge/View_source-161616?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhirupsahoo06-web/youtube-free-tools)
+
+</div>
+
+| 6 active tools | 4K output | 0 sign-ups |
+| :---: | :---: | :---: |
+| Video enhancement · link analysis | Crop video and images for Shorts, Reels, thumbnails, and more | No watermarks · no subscriptions · privacy-first workflows |
+
+<details>
+<summary><b>Explore the toolkit</b></summary>
+<br />
+
+- **Video Quality Enhancer** — upscale and enhance video up to 4K UHD.
+- **YouTube Link Analyzer** — inspect metadata, HD thumbnails, embeds, and authorized download utilities.
+- **Video Cropper** — export for YouTube, Shorts, TikTok, Reels, and custom ratios.
+- **Image Cropper** — prepare thumbnails, channel art, and community posts.
+- **Video to Audio** — extract MP3, WAV, or M4A directly in the browser.
+- **Local Video Converter** — convert local files to WebM, MP4, or WAV without server round-trips.
+
+</details>
+
 ## ✦ Selected work
 
 <table>
@@ -37,8 +65,9 @@ always building      →  interfaces with personality and purpose
   <tr>
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/abhirupsahoo06-web/youtube-free-tools">YouTube Free Tools</a></h3>
-      <p>Browser-native tools for creators: crop videos, resize thumbnails, and work with audio without server uploads.</p>
-      <code>TypeScript</code> <code>Web APIs</code>
+      <p>A live creator studio with six focused tools for 4K enhancement, crops, thumbnails, audio, analysis, and local conversion.</p>
+      <code>TypeScript</code> <code>Web APIs</code> <code>Media Processing</code><br /><br />
+      <a href="https://youtube-free-tools-liart.vercel.app/">Visit live site →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🚌 <a href="https://github.com/abhirupsahoo06-web/Parvathinath">Parvathinath</a></h3>
