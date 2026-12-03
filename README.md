@@ -88,8 +88,8 @@ always building      →  interfaces with personality and purpose
 ## GitHub signals
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abhirupsahoo06-web&show_icons=true&hide_border=true&theme=transparent&title_color=6A5AE0&icon_color=6A5AE0&text_color=4C4C4C" alt="GitHub statistics" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhirupsahoo06-web&layout=compact&hide_border=true&theme=transparent&title_color=6A5AE0&text_color=4C4C4C" alt="Top languages" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abhirup-Sahoo&theme=github_dark" alt="GitHub statistics" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abhirup-Sahoo&theme=github_dark" alt="Languages across repositories" />
 </div>
 
 <div align="center">
